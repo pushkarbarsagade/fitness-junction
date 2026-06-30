@@ -21,18 +21,28 @@ import {
   Star,
 } from "lucide-react";
 
-import heroImg from "@/assets/hero-gym.jpg";
-import logo from "@/assets/logo.png";
-import sWeight from "@/assets/service-weight.jpg";
-import sCardio from "@/assets/service-cardio.jpg";
-import sFunctional from "@/assets/service-functional.jpg";
-import sFatLoss from "@/assets/service-fatloss.jpg";
-import g1 from "@/assets/gallery-1.jpg";
-import g2 from "@/assets/gallery-2.jpg";
-import g3 from "@/assets/gallery-3.jpg";
-import g4 from "@/assets/gallery-4.jpg";
-import g5 from "@/assets/gallery-5.jpg";
-import g6 from "@/assets/gallery-6.jpg";
+const heroImg =
+  "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1920&q=80";
+const sWeight =
+  "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1024&q=80";
+const sCardio =
+  "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1024&q=80";
+const sFunctional =
+  "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=1024&q=80";
+const sFatLoss =
+  "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1024&q=80";
+const g1 =
+  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80";
+const g2 =
+  "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80";
+const g3 =
+  "https://images.unsplash.com/photo-1517637633369-e4cc28755e01?auto=format&fit=crop&w=1200&q=80";
+const g4 =
+  "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1200&q=80";
+const g5 =
+  "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80";
+const g6 =
+  "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1200&q=80";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -143,7 +153,9 @@ function Home() {
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-5">
           <a href="#home" className="flex items-center gap-3">
-            <img src={logo} alt="Fitness Junction logo" width={44} height={44} className="h-11 w-11 object-contain" />
+            <div className="flex h-11 w-11 items-center justify-center rounded-md border border-silver/30 bg-gradient-to-br from-chrome to-steel font-display text-xl text-background shadow-[0_0_24px_rgba(255,255,255,0.12)]">
+              FJ
+            </div>
             <div className="leading-tight">
               <div className="font-display text-xl tracking-[0.15em] text-metal">FITNESS</div>
               <div className="font-display text-xs tracking-[0.3em] text-muted-foreground -mt-1">JUNCTION</div>
@@ -701,7 +713,9 @@ function Home() {
         <div className="mx-auto max-w-7xl px-4 py-14 grid gap-10 md:grid-cols-3 sm:px-5">
           <div>
             <div className="flex items-center gap-3">
-              <img src={logo} alt="Fitness Junction" width={48} height={48} className="h-12 w-12 object-contain" />
+              <div className="flex h-12 w-12 items-center justify-center rounded-md border border-silver/30 bg-gradient-to-br from-chrome to-steel font-display text-xl text-background shadow-[0_0_24px_rgba(255,255,255,0.12)]">
+                FJ
+              </div>
               <div className="leading-tight">
                 <div className="font-display text-2xl tracking-[0.15em] text-metal">FITNESS</div>
                 <div className="font-display text-xs tracking-[0.3em] text-muted-foreground">JUNCTION</div>
